@@ -123,3 +123,139 @@ Gentoo is one of the most customizable and because of that beginners will have d
 Arch Linux receives constant releases rather than scheduled 
 
 Next step: complete https://labex.io/linuxjourney/courses/command-line
+
+12/05/2026 https://labex.io/linuxjourney/courses/command-line
+
+The shell:
+
+The shell is what runs behind the terminal window, it  interprets and executes the commands and print them back to you
+
+When opened the terminal window will show the shell prompt, its appearance can vary, but it often shows your username, host name, and current directory.
+
+example
+
+cooke@ubuntu:/home/cooke $
+
+$ means ready for commands as a normal user
+
+# means ready for admin tier commands
+
+Commands often follow: command options arguments
+
+
+pwd (Print Working Directory)
+
+The entire filesystem starts from a single top-level directory called the root directory, represented by a forward slash (/). From the root, the directory tree branches into subdirectories, which can contain files and more subdirectories.
+
+Here is a simplified example of what this structure looks like:
+
+/
+|-- bin
+|   |-- file1
+|   |-- file2
+|-- etc
+|   |-- file3
+|   `-- directory1
+|       |-- file4
+|       `-- file5
+|-- home
+|-- var
+
+
+Use pwd when:
+
+You are following instructions and need to confirm your location.
+
+A command failed because a file path was wrong.
+
+You moved through several directories and lost track of where you are.
+
+You want to copy the current directory path into another command.
+
+cd (Change Directory)
+
+The destination must be a directory rather than a regular file. If the directory does not exist, its name is typed incorrectly, or you lack permission to enter it, cd reports an error instead of changing location.
+
+Essential Navigation Shortcuts
+Navigating with full paths can be tedious. Fortunately, the shell provides several shortcuts to make moving around much faster.
+
+.. (parent directory): Moves you one level up to the directory containing your current one.
+~ (home directory): A shortcut to your personal home directory, like /home/pete.
+- (previous directory): Takes you back to the last directory you were in.
+You can use these shortcuts with cd:
+
+$ cd ..
+$ cd ~
+$ cd -
+
+Running cd with no directory argument also takes you to your home directory.
+
+ls (List Directories)
+
+The ls command lists files and directories so you can inspect your current location or another path.
+
+By default, the ls command will list the directories and files in your current directory. However, you can also specify a path to list the contents of a different directory.
+
+Viewing Hidden Files
+Not all files in a directory are visible by default. In Linux, filenames that start with a dot (.) are hidden. You can view them with the -a option, which stands for all.
+
+$ ls -a
+.  ..  .bashrc  Documents  Pictures
+
+Getting Detailed Information
+Another essential ls option is -l for long format. It shows file permissions, number of links, owner, group, size, modification time, and name.
+
+$ ls -l
+Here is an example of the output:
+
+pete@icebox:~$ ls -l
+total 80
+drwxr-x--- 7 pete penguingroup   4096 Nov 20 16:37 Desktop
+drwxr-x--- 2 pete penguingroup   4096 Oct 19 10:46  Documents
+drwxr-x--- 4 pete penguingroup   4096 Nov 20 09:30 Downloads
+drwxr-x--- 2 pete penguingroup   4096 Oct  7 13:13   Music
+drwxr-x--- 2 pete penguingroup   4096 Sep 21 14:02 Pictures
+drwxr-x--- 2 pete penguingroup   4096 Jul 27 12:41   Public
+drwxr-x--- 2 pete penguingroup   4096 Jul 27 12:41   Templates
+drwxr-x--- 2 pete penguingroup   4096 Jul 27 12:41   Videos
+
+For easier file sizes, add -h for human-readable output:
+
+$ ls -lh
+
+Sometimes you may want to change the sort order. The -r option lists files and directories in reverse order.
+
+$ ls -r
+
+You can sort by modification time with -t, then reverse it with -r:
+
+$ ls -lt
+$ ls -ltr
+
+Useful combinations include:
+
+$ ls -lh
+$ ls -la
+$ ls -ltr
+
+Common ls Options
+-a: Show all files, including hidden files.
+-l: Use long format.
+-h: Show human-readable sizes with -l.
+-r: Reverse the sort order.
+-t: Sort by modification time.
+-S: Sort by file size.
+-d: List the directory itself instead of its contents.
+
+Next Step: https://labex.io/lesson/touch-command?learn=true
+
+The touch command changes file timestamps. It is also commonly used to create one or more empty files.
+
+If the named file does not exist, touch creates it as an empty file:
+
+$ touch mysuperduperfile
+You can create several files in one command by listing each name:
+
+$ touch file1.txt file2.txt file3.log
+
+Next Step: https://labex.io/lesson/file-command?learn=true
