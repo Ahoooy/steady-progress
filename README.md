@@ -259,3 +259,27 @@ You can create several files in one command by listing each name:
 $ touch file1.txt file2.txt file3.log
 
 Next Step: https://labex.io/lesson/file-command?learn=true
+
+--------------------------------------------------------------------------------------------------------------------
+
+Mudança de rota, apos conversa com Rick decidi focar nos conceitos basicos que vou usar no dia a dia
+
+Linux e linguagens serao complementos
+
+O foco agora sera em redes e conceitos basico de hacking ofensivo
+
+https://app.hackingclub.com/training/learning-paths/2/lesson/242
+
+Aula sobre IP/TCP
+
+IP = Endereço unico, dentro de uma rede domestica existe o ip principal e os ips unicos dos aparelhos conectados
+
+DNS = Nome que representa um endereço IP, por exemplo google.com representa o ip 8.8.8.8
+
+TCP = Processo de basico de conexão entre IPs (SYN>SYN ACK>ACK) e a conexão é então estabelecida
+
+O Professor utiliza o terminal para simular uma conexao em loopback primeiro
+
+E depois conecta com o google e demonstra atraves do wireshark todo o processo TCP
+
+Inclusive uma mensagem enviado no loopback (oi) aparece em hexadecimal e ao traduzir na tabela ascii descobrimos a mensagem
